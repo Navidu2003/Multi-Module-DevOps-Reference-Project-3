@@ -1,0 +1,20 @@
+[versions]
+jackson = "2.18.2"
+junit = "5.11.4"
+assertj = "3.26.3"
+checkstyle = "10.20.2"
+jacoco = "0.8.12"
+
+[libraries]
+jackson-databind = { module = "com.fasterxml.jackson.core:jackson-databind", version.ref = "jackson" }
+jackson-datatype-jsr310 = { module = "com.fasterxml.jackson.datatype:jackson-datatype-jsr310", version.ref = "jackson" }
+
+junit-jupiter-api = { module = "org.junit.jupiter:junit-jupiter-api", version.ref = "junit" }
+junit-jupiter-engine = { module = "org.junit.jupiter:junit-jupiter-engine", version.ref = "junit" }
+junit-jupiter-params = { module = "org.junit.jupiter:junit-jupiter-params", version.ref = "junit" }
+
+assertj-core = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+
+[bundles]
+jackson = ["jackson-databind", "jackson-datatype-jsr310"]
+junit = ["junit-jupiter-api", "junit-jupiter-params"]
